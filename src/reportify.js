@@ -4,8 +4,7 @@
 // @version      1.0
 // @description  拦截并下载 Reportify 页面上的 PDF 文件，绕过会员限制
 // @author       Gemini
-// @match        *://reportify.cn/transcripts/*
-// @match        *://www.reportify.cn/transcripts/*
+// @match        *://reportify.cn/*
 // @grant        none
 // @run-at       document-start
 // ==/UserScript==
