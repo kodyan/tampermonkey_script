@@ -14,12 +14,14 @@
 
   // 核心函数：填入内容并触发 React 响应
   function fillSearchBox(input) {
-    const tag = "lang:zh ";
-    // 如果已经包含该标签，则不再重复添加
-    if (input.value.includes(tag.trim())) return;
-
     // 获取原有的值
     const oldValue = input.value;
+    if (oldValue !== null && oldValue !== "") {
+      return;
+    }
+
+    const tag = "lang:zh ";
+
     // 在开头插入标签
     const newValue = tag;
 
