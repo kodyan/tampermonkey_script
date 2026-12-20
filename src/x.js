@@ -1,16 +1,34 @@
 // ==UserScript==
 // @name         Twitter
 // @namespace    http://tampermonkey.net/
-// @version      2025-03-16
+// @version      2026-12-20
 // @description  try to take over the world!
 // @author       You
 // @match        https://x.com/home
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=x.com
 // @grant        none
+// @run-at       document-start
 // ==/UserScript==
 
 (function () {
   "use strict";
+
+  // 页面字号放大倍数（1 = X 默认大小，1.15 约等于大一号）
+  const FONT_SCALE = 1.15;
+
+  // X 改版后所有文字字号都会乘上 --x-font-scale，覆盖它即可整体放大字号
+  function applyFontScale() {
+    if (document.getElementById("x-font-scale-style")) {
+      return;
+    }
+    const style = document.createElement("style");
+    style.id = "x-font-scale-style";
+    // 需要 !important，才能盖掉 X 写在 :root 上的默认值
+    style.textContent = ":root { --x-font-scale: " + FONT_SCALE + " !important; }";
+    (document.head || document.documentElement).appendChild(style);
+  }
+
+  applyFontScale();
 
   // 核心函数：填入内容并触发 React 响应
   function fillSearchBox(input) {
