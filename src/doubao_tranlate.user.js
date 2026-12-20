@@ -2,6 +2,8 @@
 // @name         豆包翻译文字马克笔荧光效果
 // @namespace    http://tampermonkey.net/
 // @version      0.1
+// @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/doubao_tranlate.user.js
+// @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/doubao_tranlate.user.js
 // @description  将翻译文字改为马克笔荧光笔划过效果，取消下划线
 // @author       You
 // @match        *://*/*

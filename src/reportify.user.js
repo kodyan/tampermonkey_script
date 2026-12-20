@@ -2,6 +2,8 @@
 // @name         Reportify - PDF 下载
 // @namespace    http://tampermonkey.net/
 // @version      2.0
+// @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/reportify.user.js
+// @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/reportify.user.js
 // @description  下载 Reportify 页面内容为 PDF，支持纪要(HTML)和研报(PDF)页面
 // @author       Gemini
 // @match        *://reportify.cn/*
@@ -347,7 +349,9 @@
       if (btn) btn.textContent = "⬇ PDF";
       // 降级方案：使用打印功能
       if (
-        confirm("自动生成 PDF 失败，是否使用浏览器打印功能？\n请在打印对话框中选择"另存为 PDF"")
+        confirm(
+          '自动生成 PDF 失败，是否使用浏览器打印功能？\n请在打印对话框中选择"另存为 PDF"',
+        )
       ) {
         printContent();
       }

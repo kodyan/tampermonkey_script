@@ -2,6 +2,8 @@
 // @name         东财问答优化
 // @namespace    http://tampermonkey.net/
 // @version      0.2
+// @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/dongcai.user.js
+// @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/dongcai.user.js
 // @description  自动按时间排序 + 过滤本公司回答，只看其他公司的回答
 // @author       Gemini
 // @match        https://so.eastmoney.com/qa/s*
