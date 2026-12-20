@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Reportify - PDF 下载
 // @namespace    http://tampermonkey.net/
-// @version      2.0
+// @version      2.0.0
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/reportify.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/reportify.user.js
 // @description  下载 Reportify 页面内容为 PDF，支持纪要(HTML)和研报(PDF)页面

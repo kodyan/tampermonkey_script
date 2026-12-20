@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         雪球
 // @namespace    http://tampermonkey.net/
-// @version      2026-01-05
+// @version      1.0.0
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/xueqiu.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/xueqiu.user.js
 // @description  try to take over the world!

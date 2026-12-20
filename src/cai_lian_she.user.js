@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         财联社 - 关闭通知开关
 // @namespace    http://tampermonkey.net/
-// @version      1.0
+// @version      1.0.0
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/cai_lian_she.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/cai_lian_she.user.js
 // @description  打开或刷新页面时自动关闭桌面通知、声音提醒、语音电报

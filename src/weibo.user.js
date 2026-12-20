@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         微博脚本
 // @namespace    http://tampermonkey.net/
-// @version      1.0
+// @version      1.0.0
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/weibo.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/weibo.user.js
 // @description  示例脚本

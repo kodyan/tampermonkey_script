@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Twitter
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-20
+// @version      1.0.0
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/x.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/x.user.js
 // @description  try to take over the world!

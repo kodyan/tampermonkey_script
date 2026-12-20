@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube 转写文稿复制
 // @namespace    http://tampermonkey.net/
-// @version      5.2
+// @version      5.2.0
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/youtube.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/youtube.user.js
 // @description  转写面板打开后，在面板头部添加"📋 复制转写"按钮（带时间戳）
