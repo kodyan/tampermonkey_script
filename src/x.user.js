@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Twitter
 // @namespace    http://tampermonkey.net/
-// @version      1.0.0
+// @version      1.0.1
 // @updateURL    https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/x.user.js
 // @downloadURL  https://raw.githubusercontent.com/kodyan/tampermonkey_script/master/src/x.user.js
 // @description  try to take over the world!
@@ -15,8 +15,8 @@
 (function () {
   "use strict";
 
-  // 页面字号放大倍数（1 = X 默认大小，1.15 约等于大一号）
-  const FONT_SCALE = 1.15;
+  // 页面字号放大倍数（1 = X 默认大小，1.3 约等于大两号）
+  const FONT_SCALE = 1.3;
 
   // X 改版后所有文字字号都会乘上 --x-font-scale，覆盖它即可整体放大字号
   function applyFontScale() {
